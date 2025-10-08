@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* body{
+    background-color: aliceblue;
+} */
+ *{
+    font:Outfit;
+ }
+@theme {
+    --color-primary: #5f6FFF;
+}
+:root {
+    color-primary: #5f6FFF;
+}
+
+.active hr{
+    @apply block
+} 
+::-webkit-scrollbar{
+    @apply hidden
+}
